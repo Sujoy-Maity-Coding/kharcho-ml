@@ -1,0 +1,11 @@
+model,target,MAE,RMSE,R2
+RandomForest,accommodation_cost,9709.02,19363.76,0.9373
+XGBoost,accommodation_cost,9078.08,17479.33,0.9489
+RandomForest,activities_cost,5820.98,9178.15,0.7205
+XGBoost,activities_cost,5839.58,9565.86,0.6964
+RandomForest,food_cost,3637.89,5645.89,0.8462
+XGBoost,food_cost,3525.33,5459.9,0.8562
+RandomForest,total_cost,16017.03,26612.84,0.9367
+XGBoost,total_cost,13077.36,22064.9,0.9565
+RandomForest,transport_cost,2731.21,4764.42,0.867
+XGBoost,transport_cost,2688.89,4711.97,0.8699

@@ -1,0 +1,97 @@
+{
+  "numeric_features": [
+    "duration_days",
+    "group_size"
+  ],
+  "onehot_features": [
+    "transport_mode",
+    "accommodation_type",
+    "season"
+  ],
+  "target_encode_feature": "destination",
+  "category_targets": [
+    "transport_cost",
+    "accommodation_cost",
+    "food_cost",
+    "activities_cost"
+  ],
+  "total_target": "total_cost",
+  "best_total_model": "xgboost",
+  "best_category_model": "xgboost",
+  "feature_names": [
+    "duration_days",
+    "group_size",
+    "destination_target_enc",
+    "transport_mode_Bike",
+    "transport_mode_Bus",
+    "transport_mode_Car",
+    "transport_mode_Flight",
+    "transport_mode_Train",
+    "accommodation_type_3 Star Hotel",
+    "accommodation_type_4 Star Hotel",
+    "accommodation_type_Budget Hostel",
+    "accommodation_type_Homestay",
+    "accommodation_type_Resort",
+    "season_Monsoon",
+    "season_Summer",
+    "season_Winter"
+  ],
+  "known_destinations": [
+    "Alleppey",
+    "Amritsar",
+    "Andaman Islands",
+    "Bhopal",
+    "Chikmagalur",
+    "Coorg",
+    "Coorg Wildlife Resort Belt",
+    "Darjeeling",
+    "Dharamshala",
+    "Gangtok",
+    "Goa",
+    "Gokarna",
+    "Gulmarg",
+    "Hampi",
+    "Jaipur",
+    "Jibhi",
+    "Jodhpur",
+    "Kodaikanal",
+    "Leh-Ladakh",
+    "Mahabaleshwar",
+    "Manali",
+    "Mount Abu",
+    "Munnar",
+    "Mysore",
+    "Nainital",
+    "Ooty",
+    "Pondicherry",
+    "Pushkar",
+    "Rishikesh",
+    "Shillong",
+    "Shimla",
+    "Spiti Valley",
+    "Srinagar",
+    "Tawang",
+    "Udaipur",
+    "Varanasi",
+    "Wayanad"
+  ],
+  "known_transport_modes": [
+    "Bike",
+    "Bus",
+    "Car",
+    "Flight",
+    "Train"
+  ],
+  "known_accommodation_types": [
+    "3 Star Hotel",
+    "4 Star Hotel",
+    "Budget Hostel",
+    "Homestay",
+    "Resort"
+  ],
+  "known_seasons": [
+    "Monsoon",
+    "Summer",
+    "Winter"
+  ]
+}
